@@ -45,7 +45,7 @@ The generative task is conditional face super-resolution. Instead of unrestricte
 
 ### Current Notebook Run
 
-- Preflight test result: `17` tests passed in `76.26s`
+- Preflight test result: `17` tests passed in `76.60s`
 - Notebook display images exported: `10`
 - Saved evaluation sample panels: `1`
 - Saved inference outputs: `15`
