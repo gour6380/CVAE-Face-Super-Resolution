@@ -114,5 +114,16 @@ These commands support the same pipeline stages used by the notebook: data prepa
 
 ## Project Outputs
 
-- Notebook: [generative_model.ipynb](./generative_model.ipynb)
-- Report: [Generative_AI_Analysis_Report.pdf](./Generative_AI_Analysis_Report.pdf)
+- GitHub repository: [CVAE-Face-Super-Resolution](https://github.com/gour6380/CVAE-Face-Super-Resolution)
+- Run locally: [Reproducibility](#reproducibility)
+- End-to-end workflow: [generative_model.ipynb](./generative_model.ipynb)
+- CLI workflow: [Script Entrypoints](#script-entrypoints)
+- Report deliverable: [Generative_AI_Analysis_Report.pdf](./Generative_AI_Analysis_Report.pdf)
+- Artifact root: [`artifacts/vae_sr/`](./artifacts/vae_sr/)
+- Checkpoints: `2` files in [`artifacts/vae_sr/checkpoints/`](./artifacts/vae_sr/checkpoints/) ([best.pt](./artifacts/vae_sr/checkpoints/best.pt), [latest.pt](./artifacts/vae_sr/checkpoints/latest.pt))
+- Training metrics: `2` files in [`artifacts/vae_sr/metrics/`](./artifacts/vae_sr/metrics/) ([train_summary.json](./artifacts/vae_sr/metrics/train_summary.json), [train_metrics.csv](./artifacts/vae_sr/metrics/train_metrics.csv))
+- Evaluation outputs: `3` files in [`artifacts/vae_sr/evaluation/`](./artifacts/vae_sr/evaluation/) ([test_metrics_summary.json](./artifacts/vae_sr/evaluation/test_metrics_summary.json), [batch_001.png](./artifacts/vae_sr/evaluation/samples/batch_001.png))
+- Inference outputs: `15` PNG files in [`artifacts/vae_sr/inference/`](./artifacts/vae_sr/inference/) ([49857_sr.png](./artifacts/vae_sr/inference/49857_sr.png))
+- Notebook-exported outputs: `11` files in [`artifacts/vae_sr/notebook_outputs/`](./artifacts/vae_sr/notebook_outputs/), consisting of `10` displayed image exports plus [manifest.json](./artifacts/vae_sr/notebook_outputs/manifest.json)
+- Notebook output breakdown: `6` inspection previews in [`artifacts/vae_sr/notebook_outputs/inspection/`](./artifacts/vae_sr/notebook_outputs/inspection/), `1` loss-curve figure in [training/loss_curves.png](./artifacts/vae_sr/notebook_outputs/training/loss_curves.png), `1` copied evaluation display image in [evaluation/display_sample_01_batch_001.png](./artifacts/vae_sr/notebook_outputs/evaluation/display_sample_01_batch_001.png), `1` zoomed evaluation view in [evaluation/display_sample_01_batch_001_zoom.png](./artifacts/vae_sr/notebook_outputs/evaluation/display_sample_01_batch_001_zoom.png), and `1` inference grid in [inference/inference_grid.png](./artifacts/vae_sr/notebook_outputs/inference/inference_grid.png)
+- Logs: `1` file in [`artifacts/vae_sr/logs/`](./artifacts/vae_sr/logs/) ([vae_sr_20260314_172209.log](./artifacts/vae_sr/logs/vae_sr_20260314_172209.log))
