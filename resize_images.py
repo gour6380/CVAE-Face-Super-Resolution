@@ -9,7 +9,7 @@ from tempfile import NamedTemporaryFile
 from typing import Optional
 
 from PIL import Image, ImageOps, UnidentifiedImageError
-from tqdm import tqdm
+from tqdm.auto import tqdm
 
 Image.MAX_IMAGE_PIXELS = None
 

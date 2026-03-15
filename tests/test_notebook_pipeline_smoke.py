@@ -29,6 +29,13 @@ def test_notebook_contains_module_driven_pipeline():
     assert "infer_use_test_manifest_only" in all_code
     assert "run_dataset_inspection" in all_code
     assert "inspect_report_dir" in all_code
+    assert "save_display_outputs" in all_code
+    assert "display_output_dir" in all_code
+    assert "display_export_dpi" in all_code
+    assert "display_output_records" in all_code
+    assert "save_display_figure(" in all_code
+    assert "copy_display_image(" in all_code
+    assert "write_display_output_manifest()" in all_code
     assert "overlap_train_val" in all_code
     assert "Dataset Download and Verification Bootstrap" in all_markdown
     assert "Dataset Inspection (Task 2 Evidence)" in all_markdown

@@ -7,7 +7,7 @@ from pathlib import Path
 from typing import Optional
 
 from PIL import Image, ImageOps, UnidentifiedImageError
-from tqdm import tqdm
+from tqdm.auto import tqdm
 
 from resize_images import iter_image_paths
 
