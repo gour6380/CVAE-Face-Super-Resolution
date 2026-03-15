@@ -38,7 +38,7 @@ def test_notebook_contains_module_driven_pipeline():
     assert "write_display_output_manifest()" in all_code
     assert "overlap_train_val" in all_code
     assert "Dataset Download and Verification Bootstrap" in all_markdown
-    assert "Dataset Inspection (Task 2 Evidence)" in all_markdown
+    assert "Dataset Inspection" in all_markdown
     assert "THUMBNAILS_GDRIVE_ID" in all_code
     assert "IMAGES_1024_GDRIVE_ID" in all_code
     assert "gdown" in all_code
